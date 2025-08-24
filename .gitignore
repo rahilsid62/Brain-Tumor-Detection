@@ -1,0 +1,52 @@
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+.python-version
+
+# Jupyter (none currently, safe to keep)
+.ipynb_checkpoints/
+
+# Editor / OS noise
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp / cache
+*.log
+*.tmp
+*.temp
+*.pid
+.cache/
+*.cache/
+
+# Secrets
+*.env.*
+secrets.*
+
+# Misc swap
+*.swp
+*.swo
+~$*
+
+dataset/
+
+# Large TumorDetNet original training checkpoints (allow slim *_infer variants)
+models/tumordetnet_full.pth
+models/tumordetnet_head.pth
+models/tumordetnet_partial.pth
+models/tumordetnet_full_infer.pth
+models/tumordetnet_head_infer.pth
+models/tumordetnet_partial_infer.pth
+
+

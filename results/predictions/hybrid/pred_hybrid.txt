@@ -1,0 +1,22 @@
+Hybrid Ensemble Prediction (TumorDetNet CBAM-ResNet50 + EfficientNet-B0)
+TumorDetNet models:
+  models/tumordetnet_partial.pth
+  models/tumordetnet_full.pth
+EfficientNet models:
+  models/efficientnet_partial.pth
+  models/efficientnet_full.pth
+Family Weights -> TumorDetNet=0.3000 EfficientNet=0.7000
+Combine Mode (intra-family)=logits  Family Mode=logits
+TumorDetNet intra-weights: [0.45, 0.55]
+EfficientNet intra-weights: [0.4, 0.6]
+
+Overall Test Accuracy: 96.87%
+Class-wise Accuracy:
+  glioma: 97.67%
+  meningioma: 93.14%
+  notumor: 97.78%
+  pituitary: 98.67%
+
+Diagnostics:
+  TumorDetNet-only accuracy: 93.36%
+  EfficientNet-only accuracy: 97.41%

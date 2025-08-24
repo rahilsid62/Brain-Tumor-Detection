@@ -1,0 +1,253 @@
+{
+  "session_id": "tumordetnet_session_20250820_235021",
+  "global_best_val_acc": 92.046783625731,
+  "global_best_stage": "Full",
+  "renamed_model_files": {
+    "head_only": "tumordetnet_head.pth",
+    "partial": "tumordetnet_partial.pth",
+    "full": "tumordetnet_full.pth",
+    "original_head_only": "model_stage_best_Head-Only_20250820_235021.pth",
+    "original_partial": "model_stage_best_Partial_20250820_235021.pth",
+    "original_full": "model_stage_best_Full_20250820_235021.pth"
+  },
+  "test_accuracy_no_tta": 93.28756674294432,
+  "test_metrics_no_tta": {
+    "cm": [
+      [
+        292,
+        2,
+        2,
+        4
+      ],
+      [
+        20,
+        235,
+        31,
+        20
+      ],
+      [
+        7,
+        0,
+        398,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        298
+      ]
+    ],
+    "cm_norm": [
+      [
+        0.9733333333333334,
+        0.006666666666666667,
+        0.006666666666666667,
+        0.013333333333333334
+      ],
+      [
+        0.06535947712418301,
+        0.7679738562091504,
+        0.10130718954248366,
+        0.06535947712418301
+      ],
+      [
+        0.01728395061728395,
+        0.0,
+        0.9827160493827161,
+        0.0
+      ],
+      [
+        0.0,
+        0.006666666666666667,
+        0.0,
+        0.9933333333333333
+      ]
+    ],
+    "confusion_matrix_raw": [
+      [
+        292,
+        2,
+        2,
+        4
+      ],
+      [
+        20,
+        235,
+        31,
+        20
+      ],
+      [
+        7,
+        0,
+        398,
+        0
+      ],
+      [
+        0,
+        2,
+        0,
+        298
+      ]
+    ],
+    "confusion_matrix_normalized": [
+      [
+        0.9733333333333334,
+        0.006666666666666667,
+        0.006666666666666667,
+        0.013333333333333334
+      ],
+      [
+        0.06535947712418301,
+        0.7679738562091504,
+        0.10130718954248366,
+        0.06535947712418301
+      ],
+      [
+        0.01728395061728395,
+        0.0,
+        0.9827160493827161,
+        0.0
+      ],
+      [
+        0.0,
+        0.006666666666666667,
+        0.0,
+        0.9933333333333333
+      ]
+    ],
+    "per_class": [
+      {
+        "class": "glioma",
+        "precision": 0.9153605015673981,
+        "recall": 0.9733333333333334,
+        "f1": 0.9434571890145396,
+        "support": 300,
+        "pr_auc": 0.9872590460805097
+      },
+      {
+        "class": "meningioma",
+        "precision": 0.9832635983263598,
+        "recall": 0.7679738562091504,
+        "f1": 0.8623853211009175,
+        "support": 306,
+        "pr_auc": 0.9444374548978264
+      },
+      {
+        "class": "notumor",
+        "precision": 0.9234338747099768,
+        "recall": 0.9827160493827161,
+        "f1": 0.9521531100478469,
+        "support": 405,
+        "pr_auc": 0.993621514842124
+      },
+      {
+        "class": "pituitary",
+        "precision": 0.9254658385093167,
+        "recall": 0.9933333333333333,
+        "f1": 0.9581993569131833,
+        "support": 300,
+        "pr_auc": 0.9924532430805684
+      }
+    ],
+    "macro_f1": 0.9290487442691218,
+    "weighted_f1": 0.9305941125893024,
+    "balanced_accuracy": 0.9293391430646333,
+    "roc_auc_macro_ovr": null,
+    "pr_auc_macro": 0.9794428147252572,
+    "mcc": 0.9119303465958427,
+    "cohen_kappa": 0.9097793751935511,
+    "ece": 0.2239667134463196,
+    "brier_score": 0.17510566712274253
+  },
+  "config": {
+    "seed": 42,
+    "deterministic": false,
+    "num_classes": 4,
+    "classes": [
+      "glioma",
+      "meningioma",
+      "notumor",
+      "pituitary"
+    ],
+    "stages": [
+      [
+        "Head-Only",
+        3,
+        0.001,
+        97.0,
+        false
+      ],
+      [
+        "Partial",
+        6,
+        0.0009,
+        98.0,
+        true
+      ],
+      [
+        "Full",
+        14,
+        0.0007,
+        99.0,
+        true
+      ]
+    ],
+    "weight_decay": 0.0001,
+    "label_smoothing_head": 0.1,
+    "label_smoothing_rest": 0.05,
+    "mix_prob": 0.6,
+    "mixup_alpha": 0.4,
+    "cutmix_alpha": 1.0,
+    "max_grad_norm": 0.6,
+    "warmup_ratio": 0.2,
+    "cosine_min_lr_ratio": 0.1,
+    "ema_decay": 0.9995,
+    "ema_warmup": 100,
+    "use_ema": true,
+    "evaluate_both_ema": true,
+    "use_cbam": true,
+    "cbam_on": [
+      "layer1",
+      "layer2",
+      "layer3",
+      "layer4"
+    ],
+    "dropout_head": 0.5,
+    "gradient_checkpointing": false,
+    "checkpoint_layers": [
+      "layer3",
+      "layer4"
+    ],
+    "stratified_val_ratio": 0.15,
+    "batch_size_auto": true,
+    "early_stop_patience": 5,
+    "tta_enabled": true,
+    "tta_transforms": 4,
+    "tta_flip": true,
+    "pause_checkpoint_dir": "checkpoints",
+    "models_dir": "models",
+    "logs_dir": "training_logs",
+    "compute_full_metrics_on_val_every": 0,
+    "bootstrap_ci": false,
+    "bootstrap_iterations": 1000,
+    "ci_alpha": 0.05,
+    "device": "cuda",
+    "debug_nan": true,
+    "debug_max_batches": 0,
+    "lr_epoch_mode": true,
+    "discriminative_lrs": true,
+    "lr_multipliers": {
+      "layer1": 0.25,
+      "layer2": 0.5,
+      "layer3": 0.75,
+      "layer4": 1.0,
+      "head": 1.5
+    },
+    "debug_strict_nan": true,
+    "nan_patience": 5,
+    "stabilize_head_epoch1": true,
+    "head_epoch1_lr_scale": 0.3
+  },
+  "sklearn_metrics_available": true
+}

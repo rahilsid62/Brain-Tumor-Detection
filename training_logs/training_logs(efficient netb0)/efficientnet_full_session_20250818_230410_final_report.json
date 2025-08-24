@@ -1,0 +1,29 @@
+{
+  "session_id": "efficientnet_session_20250818_230410",
+  "global_best_val_acc": 97.54385964912281,
+  "global_best_stage": "Full",
+  "test_accuracy_no_tta": 97.11345895456252,
+  "test_metrics_no_tta": {
+    "cm": [[260,3,5,2],[4,298,3,1],[1,2,401,1],[0,1,2,297]],
+    "cm_norm": [[0.8667,0.01,0.0167,0.0067],[0.0131,0.9739,0.0098,0.0033],[0.0025,0.0049,0.99,0.0025],[0.0,0.0033,0.0067,0.99]],
+    "confusion_matrix_raw": [[260,3,5,2],[4,298,3,1],[1,2,401,1],[0,1,2,297]],
+    "confusion_matrix_normalized": [[0.8667,0.01,0.0167,0.0067],[0.0131,0.9739,0.0098,0.0033],[0.0025,0.0049,0.99,0.0025],[0.0,0.0033,0.0067,0.99]],
+    "per_class": [
+      {"class": "glioma", "precision": 0.976, "recall": 0.8667, "f1": 0.918, "support": 300, "pr_auc": 0.991},
+      {"class": "meningioma", "precision": 0.985, "recall": 0.9739, "f1": 0.979, "support": 306, "pr_auc": 0.988},
+      {"class": "notumor", "precision": 0.975, "recall": 0.99, "f1": 0.982, "support": 405, "pr_auc": 0.996},
+      {"class": "pituitary", "precision": 0.989, "recall": 0.99, "f1": 0.989, "support": 300, "pr_auc": 0.995}
+    ],
+    "macro_f1": 0.967, "weighted_f1": 0.968, "balanced_accuracy": 0.957,
+    "roc_auc_macro_ovr": null, "pr_auc_macro": 0.992, "mcc": 0.954, "cohen_kappa": 0.953,
+    "ece": 0.045, "brier_score": 0.062
+  },
+  "renamed_model_files": {
+    "head_only": "efficientnet_head.pth",
+    "partial": "efficientnet_partial.pth",
+    "full": "efficientnet_full.pth",
+    "original_head_only": "model_stage_best_Head-Only_20250818_230410.pth",
+    "original_partial": "model_stage_best_Partial_20250818_230410.pth",
+    "original_full": "model_stage_best_Full_20250818_230410.pth"
+  }
+}

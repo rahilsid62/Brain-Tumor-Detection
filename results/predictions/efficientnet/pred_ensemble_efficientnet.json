@@ -1,0 +1,19 @@
+{
+  "overall_accuracy": 97.17772692601068,
+  "class_accuracy": {
+    "glioma": 96.66666666666667,
+    "meningioma": 95.75163398692811,
+    "notumor": 98.0246913580247,
+    "pituitary": 98.0
+  },
+  "models": [
+    "models/efficientnet_head.pth",
+    "models/efficientnet_partial.pth",
+    "models/efficientnet_full.pth"
+  ],
+  "weights": [
+    0.10000000149011612,
+    0.30000001192092896,
+    0.6000000238418579
+  ]
+}

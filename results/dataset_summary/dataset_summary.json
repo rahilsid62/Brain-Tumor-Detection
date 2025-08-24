@@ -1,0 +1,29 @@
+{
+  "Training": {
+    "total": 5712,
+    "per_class": {
+      "glioma": 1321,
+      "meningioma": 1339,
+      "notumor": 1595,
+      "pituitary": 1457
+    }
+  },
+  "Validation": {
+    "total": 0,
+    "per_class": {
+      "glioma": 0,
+      "meningioma": 0,
+      "notumor": 0,
+      "pituitary": 0
+    }
+  },
+  "Testing": {
+    "total": 1311,
+    "per_class": {
+      "glioma": 300,
+      "meningioma": 306,
+      "notumor": 405,
+      "pituitary": 300
+    }
+  }
+}

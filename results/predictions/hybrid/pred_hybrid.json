@@ -1,0 +1,37 @@
+{
+  "overall_accuracy": 96.87261581420898,
+  "class_accuracy": {
+    "glioma": 97.66666889190674,
+    "meningioma": 93.13725233078003,
+    "notumor": 97.77777791023254,
+    "pituitary": 98.66666793823242
+  },
+  "tumordetnet_models": [
+    "models/tumordetnet_partial.pth",
+    "models/tumordetnet_full.pth"
+  ],
+  "efficientnet_models": [
+    "models/efficientnet_partial.pth",
+    "models/efficientnet_full.pth"
+  ],
+  "weights": {
+    "tumordetnet": 0.3,
+    "efficientnet": 0.7
+  },
+  "num_samples": 1311,
+  "combine_mode": "logits",
+  "family_mode": "logits",
+  "diagnostics": [
+    "TumorDetNet-only accuracy: 93.36%",
+    "EfficientNet-only accuracy: 97.41%"
+  ],
+  "per_class_family_weights": null,
+  "tumor_intra_weights": [
+    0.45,
+    0.55
+  ],
+  "efficient_intra_weights": [
+    0.4,
+    0.6
+  ]
+}

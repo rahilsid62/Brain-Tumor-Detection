@@ -1,0 +1,4 @@
+Split,Total,glioma,meningioma,notumor,pituitary
+Training,5712,1321,1339,1595,1457
+Validation,0,0,0,0,0
+Testing,1311,300,306,405,300
